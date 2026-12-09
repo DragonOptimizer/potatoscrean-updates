@@ -1,9 +1,9 @@
 {
-  "versionCode": 26,
-  "versionName": "0.2.24",
-  "url": "https://dragonoptimizer.github.io/potatoscrean-updates/potatoscrean-0.2.24.apk",
-  "sha256": "d4ec6e7d39ede0aad443b0e3d2f540e3e253a774046260f0073bb3b199a91588",
+  "versionCode": 27,
+  "versionName": "0.2.25",
+  "url": "https://dragonoptimizer.github.io/potatoscrean-updates/potatoscrean-0.2.25.apk",
+  "sha256": "0632ff8868d0167fb2870e36d1c14d7e474e03cf7a88ba72b1b5b7d82b34f97e",
   "size": 3496449,
-  "notes": "Quick Block releases at expiry, daily app limits count actual use, and website links can be added to a running Quick Block.",
-  "published": "2026-12-09T14:54:18Z"
+  "notes": "Adds a one-time option to end a Strict Mode timer already running before this update. Saved keywords, websites, app rules and settings are preserved.",
+  "published": "2026-12-09T17:33:14Z"
 }
