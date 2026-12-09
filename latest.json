@@ -1,9 +1,9 @@
 {
-    "versionCode":  25,
-    "versionName":  "0.2.23",
-    "url":  "https://dragonoptimizer.github.io/potatoscrean-updates/potatoscrean-0.2.23.apk",
-    "sha256":  "94c0393797cb22f164f6adb779428f006e4a7690c7263bf1cc6cf3156241d55e",
-    "size":  3496449,
-    "notes":  "Screenshots allowed, shorter text, YouTube limits, faster paste",
-    "published":  "2026-11-24T01:44:12Z"
+  "versionCode": 26,
+  "versionName": "0.2.24",
+  "url": "https://dragonoptimizer.github.io/potatoscrean-updates/potatoscrean-0.2.24.apk",
+  "sha256": "d4ec6e7d39ede0aad443b0e3d2f540e3e253a774046260f0073bb3b199a91588",
+  "size": 3496449,
+  "notes": "Quick Block releases at expiry, daily app limits count actual use, and website links can be added to a running Quick Block.",
+  "published": "2026-12-09T14:54:18Z"
 }
