@@ -1,9 +1,9 @@
 {
-  "versionCode": 27,
-  "versionName": "0.2.25",
-  "url": "https://dragonoptimizer.github.io/potatoscrean-updates/potatoscrean-0.2.25.apk",
-  "sha256": "0632ff8868d0167fb2870e36d1c14d7e474e03cf7a88ba72b1b5b7d82b34f97e",
-  "size": 3496449,
-  "notes": "Adds a one-time option to end a Strict Mode timer already running before this update. Saved keywords, websites, app rules and settings are preserved.",
-  "published": "2026-12-09T17:33:14Z"
+    "versionCode":  28,
+    "versionName":  "0.2.26",
+    "url":  "https://dragonoptimizer.github.io/potatoscrean-updates/potatoscrean-0.2.26.apk",
+    "sha256":  "245d92480953acaeb44c6c44210d0b94665696d473c672b01d66b3cfa1ff5e16",
+    "size":  3512833,
+    "notes":  "Shows the remaining Strict Mode time when you request device administrator deactivation. The warning ends at zero. No changes to saved rules, timers or settings.",
+    "published":  "2026-12-23T01:25:38Z"
 }
